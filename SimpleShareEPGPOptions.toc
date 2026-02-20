@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: Simple Share EPGP Options
+## Notes: Additional variables for AddOn "Simple Share EPGP".
+## Author: Andrgit
+## X-Website: https://github.com/AndrgitA/SimpleShareEPGPOptions
+## Version: 1.0
+## RequiredDeps: SimpleShareEPGP
+
+config.lua
